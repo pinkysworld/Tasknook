@@ -15,7 +15,7 @@
 <meta property="og:description" content="Help for Tasknook: moving from Microsoft To Do, backups, contact.">
 <meta property="og:url" content="https://minh.systems/Tasknook/en/support.html">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../style.css?v=1">
+<link rel="stylesheet" href="../style.css?v=2">
 </head><body class="document-page"><a class="skip" href="#main">Skip to content</a>
 <header class="top"><nav aria-label="Navigation" class="wrap"><a class="brand" href="./"><img alt="" height="40" src="../img/logo.svg" width="40"/><span>Tasknook<small>Offline to-do list</small></span></a>
 <div class="links"><a href="./#features">Features</a><a href="support.html">Help &amp; support</a><a class="lang" href="../support.html" hreflang="de" lang="de" aria-label="Auf Deutsch lesen">DE</a>
@@ -32,11 +32,11 @@
 </section>
 <section class="card doc-section">
 <h2><span id="import">Moving from Microsoft To Do</span></h2>
-<p><strong>Option 1 – Microsoft account (optional, needs internet):</strong> In Tasknook choose “Import → From Microsoft account”, sign in with Microsoft, allow read-only access, pick your lists, check the preview, import. If your version does not offer this option, use option 2 or 3.</p><p><strong>Option 2 – Classic Outlook for Windows:</strong> File → Open &amp; Export → Import/Export → Export to a file → Comma Separated Values → choose the Tasks folder. Import the CSV file in Tasknook. This export does not include steps.</p><p><strong>Option 3 – Graph JSON:</strong> Save the responses of <code>GET /me/todo/lists</code> and <code>/me/todo/lists/{id}/tasks</code> as JSON files (for example with Graph Explorer) and import the folder in Tasknook.</p><p><strong>Official Microsoft export:</strong> Microsoft announced an export before June 30, 2027. Once the format is known, we will add it in an update.</p>
+<p><strong>Classic Outlook for Windows:</strong> File → Open &amp; Export → Import/Export → Export to a file → Comma Separated Values → Tasks. This CSV does not include steps.</p><p><strong>Existing Graph JSON:</strong> If you already have Microsoft To Do list and task responses saved as JSON, select the files in the import screen and review which lists Tasknook recognizes.</p><p><strong>Before confirming:</strong> Check the list names and fields in the preview. Keep the original export. Support for Microsoft’s announced retirement export is not confirmed.</p>
 </section>
 <section class="card doc-section">
 <h2>What is not imported</h2>
-<p>Microsoft's exports do not include My Day selections, list groups or file attachments. The import report shows exactly what is missing. Shared lists are imported as a local copy.</p>
+<p>The import report lists missing or skipped fields. Available data differs by export format. Tasknook does not sync shared lists.</p>
 </section>
 <section class="card doc-section">
 <h2>Backup and restore</h2>
