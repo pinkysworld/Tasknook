@@ -1,9 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://minh.systems/Tasknook/index.html</loc></url>
-<url><loc>https://minh.systems/Tasknook/en/index.html</loc></url>
-<url><loc>https://minh.systems/Tasknook/privacy.html</loc></url>
-<url><loc>https://minh.systems/Tasknook/en/privacy.html</loc></url>
-<url><loc>https://minh.systems/Tasknook/support.html</loc></url>
-<url><loc>https://minh.systems/Tasknook/en/support.html</loc></url>
+  <url><loc>https://minh.systems/Tasknook/index.html</loc></url>
+  <url><loc>https://minh.systems/Tasknook/support.html</loc></url>
+  <url><loc>https://minh.systems/Tasknook/privacy.html</loc></url>
+  <url><loc>https://minh.systems/Tasknook/en/index.html</loc></url>
+  <url><loc>https://minh.systems/Tasknook/en/support.html</loc></url>
+  <url><loc>https://minh.systems/Tasknook/en/privacy.html</loc></url>
+  <url><loc>https://minh.systems/Tasknook/es/index.html</loc></url>
+  <url><loc>https://minh.systems/Tasknook/es/support.html</loc></url>
+  <url><loc>https://minh.systems/Tasknook/es/privacy.html</loc></url>
+  <url><loc>https://minh.systems/Tasknook/fr/index.html</loc></url>
+  <url><loc>https://minh.systems/Tasknook/fr/support.html</loc></url>
+  <url><loc>https://minh.systems/Tasknook/fr/privacy.html</loc></url>
+  <url><loc>https://minh.systems/Tasknook/it/index.html</loc></url>
+  <url><loc>https://minh.systems/Tasknook/it/support.html</loc></url>
+  <url><loc>https://minh.systems/Tasknook/it/privacy.html</loc></url>
+  <url><loc>https://minh.systems/Tasknook/ja/index.html</loc></url>
+  <url><loc>https://minh.systems/Tasknook/ja/support.html</loc></url>
+  <url><loc>https://minh.systems/Tasknook/ja/privacy.html</loc></url>
+  <url><loc>https://minh.systems/Tasknook/pt-br/index.html</loc></url>
+  <url><loc>https://minh.systems/Tasknook/pt-br/support.html</loc></url>
+  <url><loc>https://minh.systems/Tasknook/pt-br/privacy.html</loc></url>
+  <url><loc>https://minh.systems/Tasknook/zh-hant/index.html</loc></url>
+  <url><loc>https://minh.systems/Tasknook/zh-hant/support.html</loc></url>
+  <url><loc>https://minh.systems/Tasknook/zh-hant/privacy.html</loc></url>
 </urlset>
