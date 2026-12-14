@@ -108,9 +108,9 @@ for code, (path, tag, native, feature, move) in lang.items():
 <h1>{h('hero1')}<br><em>{h('hero2')}</em></h1><p class="lead">{h('intro')}</p>
 <div class="actions"><a class="btn" href="#{feature}">{h('features')}</a><a class="text-link" href="support.html#import">{h('guide')}</a></div>
 <p class="note">{h('coming')}</p></div>
-<figure class="tasknook-preview"><a href="{rel}img/tasknook-windows-preview-light.png" aria-label="{h('shotFull')}"><picture>
-<source media="(prefers-color-scheme: dark)" srcset="{rel}img/tasknook-windows-preview-dark.png">
-<img src="{rel}img/tasknook-windows-preview-light.png" width="1938" height="1038" alt="{h('shotAlt')}" fetchpriority="high">
+<figure class="tasknook-preview"><a href="{rel}img/tasknook-de-light.png" aria-label="{h('shotFull')}"><picture>
+<source media="(prefers-color-scheme: dark)" srcset="{rel}img/tasknook-de-dark.png">
+<img src="{rel}img/tasknook-de-light.png" width="1938" height="1038" alt="{h('shotAlt')}" fetchpriority="high">
 </picture></a><figcaption>{h('shotCaption')}</figcaption></figure></div></section>
 <section id="{feature}"><div class="wrap"><div class="section-heading"><h2>{h('featuresTitle')}</h2></div><div class="feature-grid">{cards}</div></div></section>
 <section id="{move}"><div class="wrap import-grid"><div><h2>{h('importTitle')}</h2>
