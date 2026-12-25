@@ -21,7 +21,7 @@
 <meta property="og:description" content="Application locale de gestion de tâches pour Windows 10 et 11 : listes, Ma journée, étapes, récurrences et import de fichiers depuis Microsoft To Do et Outlook classique. Hors ligne, sans compte, achat unique.">
 <meta property="og:url" content="https://minh.systems/Tasknook/fr/index.html">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../style.css?v=4">
+<link rel="stylesheet" href="../style.css?v=5">
 </head>
 <body>
 <a class="skip" href="#main">Aller au contenu</a>
@@ -34,15 +34,15 @@
 <p class="hero-meta">Pour Windows 10 et 11 · Hors ligne · Achat unique</p>
 <h1>Vos listes de tâches, conservées sur votre PC Windows.</h1>
 <p class="lead">Tasknook gère vos listes, vos priorités du jour, vos étapes et vos échéances récurrentes directement sur votre ordinateur. Sans compte, sans synchronisation cloud et sans abonnement, avec un import guidé pour vos fichiers issus de Microsoft To Do et d’Outlook classique. Si vous le souhaitez, Tasknook peut aussi lire vos listes To Do directement depuis votre compte Microsoft, en lecture seule et uniquement lorsque vous lancez l’import.</p>
-<div class="actions"><a class="btn" href="#move">Migrer depuis Microsoft To Do</a><a class="btn-quiet" href="support.html">Guide d’utilisation</a></div>
-<p class="status-note">Bientôt dans le Microsoft Store · Publication en préparation, téléchargement non disponible.</p>
+<div class="actions"><a class="store-badge" href="https://apps.microsoft.com/detail/9ND7XPC6CC7Q?cid=tasknook-web-fr" target="_blank" rel="noopener"><img src="../img/microsoft-store-en.svg" alt="Télécharger Tasknook dans le Microsoft Store" width="161" height="44"></a><a class="btn" href="#move">Migrer depuis Microsoft To Do</a><a class="btn-quiet" href="support.html">Guide d’utilisation</a></div>
+<p class="status-note">Disponible dans le Microsoft Store en achat unique ; le Store affiche le prix pour votre pays. La version d’essai permet jusqu’à 3 listes personnelles et 50 tâches en cours.</p>
 </div>
 <figure class="app-stage">
 <a class="app-frame" href="../img/tasknook-en-light.png" aria-label="Ouvrir la capture d’écran en taille réelle"><picture>
 <source media="(prefers-color-scheme: dark)" srcset="../img/tasknook-en-dark.png">
 <img src="../img/tasknook-en-light.png" width="1600" height="900" alt="Interface Windows de Tasknook avec la barre latérale des listes, la saisie rapide et le panneau de détails d’une tâche" fetchpriority="high">
 </picture></a>
-<figcaption><span>Tasknook sous Windows : navigation dans les listes, saisie rapide et détails de la tâche</span><span>Aperçu · interface en anglais</span></figcaption>
+<figcaption><span>Tasknook sous Windows : navigation dans les listes, saisie rapide et détails de la tâche</span><span>Interface en anglais</span></figcaption>
 </figure>
 </div></section>
 
@@ -91,7 +91,7 @@
 <h3 id="specs-heading">Caractéristiques techniques</h3>
 <dl class="spec-list">
 <dt>Système</dt><dd>Windows 10 (version 2004, build 19041 ou ultérieure) et Windows 11 · x64 et ARM64</dd>
-<dt>Modèle d’achat</dt><dd>Achat unique sur le Microsoft Store, sans abonnement · Publication en préparation</dd>
+<dt>Modèle d’achat</dt><dd>Achat unique sur le Microsoft Store, sans abonnement · Version d’essai avec jusqu’à 3 listes personnelles et 50 tâches en cours</dd>
 <dt>Données</dt><dd>Stockage local sur le PC, utilisation hors ligne, sans compte ni télémétrie (<a href="privacy.html">Confidentialité</a>)</dd>
 <dt>Apparence</dt><dd>Thèmes clair et sombre (selon le réglage Windows ou au choix)</dd>
 <dt>Langues</dt><dd>8 langues d’interface : français, allemand, anglais, espagnol, italien, japonais, portugais (Brésil), chinois traditionnel</dd>
@@ -105,11 +105,11 @@
 <p>Le <a href="support.html">guide d’utilisation</a> détaille également le fonctionnement courant.</p>
 </div>
 <div class="faq-list">
-<details><summary>Quand Tasknook sera-t-il disponible dans le Microsoft Store ?</summary><p>La publication dans le Microsoft Store est en cours de préparation ; il n’existe pas encore de téléchargement public. Tasknook sera proposé en achat unique, sans abonnement et sans publicité.</p></details>
+<details><summary>Existe-t-il une version d’essai ?</summary><p>Oui. La version d’essai permet de créer jusqu’à 3 listes personnelles et 50 tâches en cours ; ces limites s’appliquent aussi à l’importation. La version complète est un achat unique dans le <a href="https://apps.microsoft.com/detail/9ND7XPC6CC7Q?cid=tasknook-web-fr" target="_blank" rel="noopener">Microsoft Store</a>, sans abonnement et sans publicité. Le Store affiche le prix pour votre pays.</p></details>
 <details><summary>Quels fichiers issus de Microsoft To Do et d’Outlook sont pris en charge ?</summary><p>Tasknook lit les fichiers Graph JSON de Microsoft To Do (fichier unique, dossier ou archive .zip, issus par exemple de Microsoft Graph Explorer ou d’outils d’export JSON compatibles) ainsi que les fichiers CSV de tâches exportés depuis Outlook classique pour Windows. Un aperçu précède toujours l’enregistrement.</p></details>
 <details><summary>Qu’en est-il de l’export officiel annoncé par Microsoft avant la fermeture de To Do ?</summary><p>Microsoft a annoncé la mise à disposition d’un export avant l’arrêt du 30 juin 2027, sans en publier le format ni la structure pour le moment. Nous étudierons sa compatibilité dès que sa spécification sera disponible, sans promettre de prise en charge avant vérification.</p></details>
 <details><summary>Tous les champs, pièces jointes et partages sont-ils conservés ?</summary><p>Cela dépend du fichier source. Depuis Graph JSON, Tasknook reprend listes, tâches, étapes, notes, échéances, récurrences, rappels et catégories. Les pièces jointes ne sont pas importées mais figurent au rapport, et les listes partagées deviennent des copies locales non synchronisées. Les CSV d’Outlook ne comportent ni étapes ni sélection Ma journée.</p></details>
-<details><summary>Faut-il créer un compte ou disposer d’une connexion Internet ?</summary><p>Non pour l’usage quotidien. Tasknook fonctionne sans compte Tasknook, sans cloud et sans télémétrie. Seuls l’achat, le téléchargement et la vérification de licence passeront par le Microsoft Store.</p></details>
+<details><summary>Faut-il créer un compte ou disposer d’une connexion Internet ?</summary><p>Non pour l’usage quotidien. Tasknook fonctionne sans compte Tasknook, sans cloud et sans télémétrie. Seuls l’achat, le téléchargement et la vérification de licence passent par le Microsoft Store.</p></details>
 <details><summary>Comment sauvegarder mes données ou changer de PC ?</summary><p>Les commandes <strong>Sauvegarder maintenant</strong> et <strong>Enregistrer une copie de la base de données sous…</strong> génèrent une sauvegarde .db complète, restaurable sur un autre PC. Vous choisissez librement le dossier des sauvegardes automatiques et pouvez exporter vos listes en JSON Tasknook, CSV ou Markdown.</p></details>
 </div>
 </div></section>

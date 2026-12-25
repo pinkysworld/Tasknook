@@ -21,7 +21,7 @@
 <meta property="og:description" content="Lokale Aufgaben-App für Windows 10 und 11 mit Listen, Mein Tag, Schritten, Wiederholungen und Dateiimport aus Microsoft To Do und Outlook. Offline, ohne Konto, Einmalkauf.">
 <meta property="og:url" content="https://minh.systems/Tasknook/index.html">
 <link rel="icon" href="./favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="./style.css?v=4">
+<link rel="stylesheet" href="./style.css?v=5">
 </head>
 <body>
 <a class="skip" href="#main">Zum Inhalt</a>
@@ -34,15 +34,15 @@
 <p class="hero-meta">Für Windows 10 und 11 · Offline · Einmalkauf</p>
 <h1>Deine Aufgaben auf deinem Windows-PC.</h1>
 <p class="lead">Tasknook verwaltet Listen, tägliche Vorhaben, Schritte und wiederkehrende Termine lokal auf deinem Rechner. Du brauchst weder ein Tasknook-Konto noch Cloud oder Abo und kannst vorhandene Listen aus Microsoft To Do und dem klassischen Outlook aus Dateien übernehmen. Auf Wunsch liest Tasknook deine To-Do-Listen auch direkt aus deinem Microsoft-Konto, nur lesend und nur, wenn du den Import startest.</p>
-<div class="actions"><a class="btn" href="#umzug">Umzug von Microsoft To Do</a><a class="btn-quiet" href="support.html">Bedienungsanleitung</a></div>
-<p class="status-note">Bald im Microsoft Store · Veröffentlichung in Vorbereitung, noch kein Download.</p>
+<div class="actions"><a class="store-badge" href="https://apps.microsoft.com/detail/9ND7XPC6CC7Q?cid=tasknook-web-de" target="_blank" rel="noopener"><img src="./img/microsoft-store-de.svg" alt="Download im Microsoft Store" width="183" height="44"></a><a class="btn" href="#umzug">Umzug von Microsoft To Do</a><a class="btn-quiet" href="support.html">Bedienungsanleitung</a></div>
+<p class="status-note">Im Microsoft Store erhältlich. Einmalkauf, 5,99 € in Deutschland. Die Testversion umfasst bis zu 3 eigene Listen und 50 offene Aufgaben.</p>
 </div>
 <figure class="app-stage">
 <a class="app-frame" href="./img/tasknook-de-light.png" aria-label="App-Screenshot in Originalgröße öffnen"><picture>
 <source media="(prefers-color-scheme: dark)" srcset="./img/tasknook-de-dark.png">
 <img src="./img/tasknook-de-light.png" width="1600" height="900" alt="Tasknook unter Windows mit Listennavigation, Schnelleingabe und geöffneter Detailspalte" fetchpriority="high">
 </picture></a>
-<figcaption><span>Tasknook unter Windows: Listennavigation, Schnelleingabe und Aufgabendetails</span><span>Vorschau · deutsche Oberfläche</span></figcaption>
+<figcaption><span>Tasknook unter Windows: Listennavigation, Schnelleingabe und Aufgabendetails</span><span>Deutsche Oberfläche</span></figcaption>
 </figure>
 </div></section>
 
@@ -91,7 +91,7 @@
 <h3 id="specs-heading">Technische Eckdaten</h3>
 <dl class="spec-list">
 <dt>System</dt><dd>Windows 10 (ab Version 2004, Build 19041) und Windows 11 · x64 und ARM64</dd>
-<dt>Kaufmodell</dt><dd>Einmalkauf im Microsoft Store, kein Abo · Veröffentlichung in Vorbereitung</dd>
+<dt>Kaufmodell</dt><dd>Einmalkauf im Microsoft Store, kein Abo · Testversion mit bis zu 3 eigenen Listen und 50 offenen Aufgaben</dd>
 <dt>Datenhaltung</dt><dd>Lokal auf dem PC, offline nutzbar, kein Konto und keine Telemetrie (<a href="privacy.html">Datenschutz</a>)</dd>
 <dt>Darstellung</dt><dd>Hell und Dunkel (folgt der Windows-Einstellung oder eigener Auswahl)</dd>
 <dt>Sprachen</dt><dd>8 Oberflächensprachen: Deutsch, Englisch, Französisch, Spanisch, Italienisch, Japanisch, Portugiesisch (Brasilien), Traditionelles Chinesisch</dd>
@@ -105,11 +105,11 @@
 <p>Fragen zur Bedienung beantwortet auch die <a href="support.html">Anleitung</a>.</p>
 </div>
 <div class="faq-list">
-<details><summary>Wann erscheint Tasknook im Microsoft Store?</summary><p>Die Veröffentlichung im Microsoft Store wird derzeit vorbereitet; einen Download gibt es noch nicht. Tasknook erscheint als Einmalkauf ohne Abo und ohne Werbung.</p></details>
+<details><summary>Gibt es eine Testversion?</summary><p>Ja. In der Testversion kannst du bis zu 3 eigene Listen und 50 offene Aufgaben anlegen; diese Grenzen gelten auch beim Import. Die Vollversion ist ein Einmalkauf im <a href="https://apps.microsoft.com/detail/9ND7XPC6CC7Q?cid=tasknook-web-de" target="_blank" rel="noopener">Microsoft Store</a> ohne Abo und ohne Werbung und kostet in Deutschland 5,99 €.</p></details>
 <details><summary>Welche Exporte aus Microsoft To Do und Outlook werden unterstützt?</summary><p>Tasknook liest Graph-JSON-Dateien aus Microsoft To Do (einzeln, als Ordner oder als .zip, zum Beispiel über den Microsoft Graph Explorer oder kompatible JSON-Export-Werkzeuge erstellt) sowie Aufgaben-CSV-Dateien aus dem klassischen Outlook für Windows. Vor dem Speichern siehst du immer eine Vorschau.</p></details>
 <details><summary>Was ist mit dem offiziellen Export, den Microsoft zum Ende von To Do angekündigt hat?</summary><p>Microsoft hat vor der Einstellung am 30. Juni 2027 eine eigene Exportfunktion angekündigt, das Dateiformat und den genauen Umfang aber noch nicht veröffentlicht. Sobald eine Spezifikation vorliegt, prüfen wir die Unterstützung; zusagen können wir sie erst nach erfolgreichem Test.</p></details>
 <details><summary>Werden alle Felder, Anhänge und geteilten Listen übernommen?</summary><p>Das hängt von der Quelle ab. Aus Graph-JSON übernimmt Tasknook Listen, Aufgaben, Schritte, Notizen, Fälligkeiten, Wiederholungen, Erinnerungen und Kategorien. Dateianhänge werden nicht importiert, aber im Bericht genannt; geteilte Listen werden als lokale Kopie übernommen und nicht weiter synchronisiert. Outlook-CSV enthält technisch keine Schritte und keine Zuordnung zu Mein Tag.</p></details>
-<details><summary>Brauche ich ein Konto oder eine Internetverbindung?</summary><p>Für die tägliche Arbeit nicht. Tasknook benötigt kein Tasknook-Konto, nutzt keine Cloud und sendet keine Telemetrie. Lediglich Kauf, Download und Lizenzprüfung laufen später über den Microsoft Store.</p></details>
+<details><summary>Brauche ich ein Konto oder eine Internetverbindung?</summary><p>Für die tägliche Arbeit nicht. Tasknook benötigt kein Tasknook-Konto, nutzt keine Cloud und sendet keine Telemetrie. Lediglich Kauf, Download und Lizenzprüfung laufen über den Microsoft Store.</p></details>
 <details><summary>Wie sichere ich meine Aufgaben oder ziehe auf einen neuen PC um?</summary><p>Über <strong>Jetzt sichern</strong> oder <strong>Datenbankkopie speichern unter…</strong> legst du eine vollständige .db-Sicherung an, die sich auf einem anderen PC wiederherstellen lässt. Den Ordner für automatische Sicherungen wählst du selbst. Zusätzlich kannst du Listen jederzeit als Tasknook-JSON, CSV oder Markdown exportieren.</p></details>
 </div>
 </div></section>

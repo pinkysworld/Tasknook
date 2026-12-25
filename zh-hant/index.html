@@ -21,7 +21,7 @@
 <meta property="og:description" content="適用於 Windows 10 與 11 的本機待辦事項應用程式，提供清單、我的一天、步驟、重複排程，並可從 Microsoft To Do 與傳統版 Outlook 匯入檔案。離線運作、免帳號、買斷制。">
 <meta property="og:url" content="https://minh.systems/Tasknook/zh-hant/index.html">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../style.css?v=4">
+<link rel="stylesheet" href="../style.css?v=5">
 </head>
 <body>
 <a class="skip" href="#main">跳至主要內容</a>
@@ -34,15 +34,15 @@
 <p class="hero-meta">適用於 Windows 10 與 11 · 離線運作 · 一次付費買斷</p>
 <h1>將待辦事項安心保存在您的 Windows 電腦上。</h1>
 <p class="lead">Tasknook 在本機管理您的清單、每日計畫、步驟與重複到期日。無須註冊帳號、不依賴雲端同步、沒有訂閱費用，並提供引導式檔案匯入，協助您移轉 Microsoft To Do 與傳統版 Outlook 的既有清單。如有需要，Tasknook 也能直接從您的 Microsoft 帳戶讀取 To Do 清單（僅讀取，且只在您開始匯入時進行）。</p>
-<div class="actions"><a class="btn" href="#move">從 Microsoft To Do 移轉</a><a class="btn-quiet" href="support.html">閱讀使用指南</a></div>
-<p class="status-note">即將在 Microsoft Store 上架 · 目前正在準備發布，尚未開放下載。</p>
+<div class="actions"><a class="store-badge" href="https://apps.microsoft.com/detail/9ND7XPC6CC7Q?cid=tasknook-web-zh-hant" target="_blank" rel="noopener"><img src="../img/microsoft-store-en.svg" alt="在 Microsoft Store 取得 Tasknook" width="161" height="44"></a><a class="btn" href="#move">從 Microsoft To Do 移轉</a><a class="btn-quiet" href="support.html">閱讀使用指南</a></div>
+<p class="status-note">已在 Microsoft Store 上架，一次付費買斷；您所在地區的價格請見商店頁面。試用版最多可建立 3 份自訂清單和 50 項未完成的待辦事項。</p>
 </div>
 <figure class="app-stage">
 <a class="app-frame" href="../img/tasknook-en-light.png" aria-label="以原始尺寸開啟應用程式擷取畫面"><picture>
 <source media="(prefers-color-scheme: dark)" srcset="../img/tasknook-en-dark.png">
 <img src="../img/tasknook-en-light.png" width="1600" height="900" alt="Tasknook 的 Windows 介面，顯示清單導覽列、快速輸入欄與待辦事項詳細資料面板" fetchpriority="high">
 </picture></a>
-<figcaption><span>Windows 版 Tasknook：清單側邊欄、快速輸入與詳細資料面板</span><span>預覽 · 英文介面</span></figcaption>
+<figcaption><span>Windows 版 Tasknook：清單側邊欄、快速輸入與詳細資料面板</span><span>英文介面</span></figcaption>
 </figure>
 </div></section>
 
@@ -91,7 +91,7 @@
 <h3 id="specs-heading">技術規格</h3>
 <dl class="spec-list">
 <dt>作業系統</dt><dd>Windows 10（2004 版、組建 19041 以上）與 Windows 11 · 支援 x64 與 ARM64</dd>
-<dt>授權方式</dt><dd>Microsoft Store 一次付費買斷，無訂閱制 · 上架準備中</dd>
+<dt>授權方式</dt><dd>Microsoft Store 一次付費買斷，無訂閱制 · 試用版最多 3 份自訂清單和 50 項未完成的待辦事項</dd>
 <dt>資料儲存</dt><dd>儲存於本機電腦、可離線使用、免帳號且無遙測（<a href="privacy.html">隱私權說明</a>）</dd>
 <dt>外觀主題</dt><dd>淺色與深色模式（可跟隨 Windows 系統設定或手動切換）</dd>
 <dt>介面語言</dt><dd>內建 8 種語言：繁體中文、德文、英文、法文、西班牙文、義大利文、日文、葡萄牙文（巴西）</dd>
@@ -105,11 +105,11 @@
 <p>若需逐步操作說明，請參閱<a href="support.html">使用指南</a>。</p>
 </div>
 <div class="faq-list">
-<details><summary>Tasknook 何時會在 Microsoft Store 上架？</summary><p>目前正在準備 Microsoft Store 的發布作業，尚未提供公開下載。Tasknook 將採一次付費買斷制，沒有訂閱費用，也不含廣告。</p></details>
+<details><summary>有試用版嗎？</summary><p>有。試用版最多可建立 3 份自訂清單和 50 項未完成的待辦事項，匯入時也適用相同上限。完整版在 <a href="https://apps.microsoft.com/detail/9ND7XPC6CC7Q?cid=tasknook-web-zh-hant" target="_blank" rel="noopener">Microsoft Store</a> 一次付費買斷，沒有訂閱費用，也不含廣告。您所在地區的價格請見商店頁面。</p></details>
 <details><summary>支援哪些從 Microsoft To Do 與 Outlook 匯出的檔案？</summary><p>Tasknook 支援 Microsoft To Do 的 Graph JSON 檔案（單一檔案、資料夾或 .zip 壓縮檔，例如由 Microsoft Graph Explorer 或相容 JSON 匯出工具所儲存的檔案），以及從 Windows 傳統版 Outlook 匯出的工作 CSV 檔案。每次匯入前都會先顯示預覽。</p></details>
 <details><summary>是否支援 Microsoft 預告的 To Do 結束服務官方匯出檔？</summary><p>Microsoft 表示會在 2027 年 6 月 30 日終止服務前提供匯出功能，但目前尚未公開檔案格式與欄位規格。待官方規格公布後我們會進行評估與測試，在此之前無法預先承諾支援。</p></details>
 <details><summary>所有欄位、附件與共用清單都能完整保留嗎？</summary><p>視來源格式而定。從 Graph JSON 可匯入清單、待辦事項、步驟、備註、到期日、重複排程、提醒與類別；附加檔案不會匯入但會列於報告中，共用清單則會成為不同步的本機副本。Outlook CSV 本身不包含步驟與「我的一天」標記。</p></details>
-<details><summary>日常使用需要註冊帳號或連線網路嗎？</summary><p>不需要。Tasknook 不需註冊帳號、不使用雲端服務，也不傳送遙測資料。僅在日後透過 Microsoft Store 購買、下載與驗證授權時會連線至商店。</p></details>
+<details><summary>日常使用需要註冊帳號或連線網路嗎？</summary><p>不需要。Tasknook 不需註冊帳號、不使用雲端服務，也不傳送遙測資料。僅在透過 Microsoft Store 購買、下載與驗證授權時會連線至商店。</p></details>
 <details><summary>如何備份資料或移轉到另一台電腦？</summary><p>使用 <strong>立即備份</strong> 或 <strong>另存資料庫副本…</strong> 即可建立完整的 .db 備份檔，並可在另一台 Windows 電腦上還原。您可自訂自動備份資料夾，也能隨時匯出為 Tasknook JSON、CSV 或 Markdown。</p></details>
 </div>
 </div></section>

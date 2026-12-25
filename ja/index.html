@@ -21,7 +21,7 @@
 <meta property="og:description" content="Windows 10 / 11 向けのローカル ToDo アプリ。リスト、今日の予定、ステップ、繰り返し設定に加え、Microsoft To Do や従来版 Outlook からのファイル取り込みに対応。アカウント不要・買い切り。">
 <meta property="og:url" content="https://minh.systems/Tasknook/ja/index.html">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../style.css?v=4">
+<link rel="stylesheet" href="../style.css?v=5">
 </head>
 <body>
 <a class="skip" href="#main">本文へ移動</a>
@@ -34,15 +34,15 @@
 <p class="hero-meta">Windows 10 / 11 対応 · オフライン動作 · 買い切り</p>
 <h1>日々のタスクを、お使いの Windows PC に。</h1>
 <p class="lead">Tasknook は、リストやその日の予定、細かなステップ、繰り返しの期限を PC 内で管理する ToDo アプリです。アカウント登録やクラウド同期、サブスクリプションは不要で、Microsoft To Do や従来版 Outlook から書き出したファイルの取り込みにも対応しています。ご希望なら、Microsoft アカウントから To Do のリストを直接読み込むこともできます（読み取り専用、インポートを開始したときのみ）。</p>
-<div class="actions"><a class="btn" href="#move">Microsoft To Do からの移行手順</a><a class="btn-quiet" href="support.html">使い方ガイドを見る</a></div>
-<p class="status-note">Microsoft Store での公開に向けて準備中です（現在ダウンロードはできません）。</p>
+<div class="actions"><a class="store-badge" href="https://apps.microsoft.com/detail/9ND7XPC6CC7Q?cid=tasknook-web-ja" target="_blank" rel="noopener"><img src="../img/microsoft-store-en.svg" alt="Microsoft Store で Tasknook を入手" width="161" height="44"></a><a class="btn" href="#move">Microsoft To Do からの移行手順</a><a class="btn-quiet" href="support.html">使い方ガイドを見る</a></div>
+<p class="status-note">Microsoft Store で公開中の買い切りアプリです。お住まいの国や地域での価格はストアに表示されます。試用版では、自分で作るリストを 3 件、未完了のタスクを 50 件まで使えます。</p>
 </div>
 <figure class="app-stage">
 <a class="app-frame" href="../img/tasknook-en-light.png" aria-label="スクリーンショットを原寸で開く"><picture>
 <source media="(prefers-color-scheme: dark)" srcset="../img/tasknook-en-dark.png">
 <img src="../img/tasknook-en-light.png" width="1600" height="900" alt="リスト一覧、クイック入力欄、詳細パネルを備えた Tasknook の Windows 画面" fetchpriority="high">
 </picture></a>
-<figcaption><span>Windows 版 Tasknook：リスト切り替え、クイック入力、タスク詳細パネル</span><span>プレビュー · 英語版の画面</span></figcaption>
+<figcaption><span>Windows 版 Tasknook：リスト切り替え、クイック入力、タスク詳細パネル</span><span>英語版の画面</span></figcaption>
 </figure>
 </div></section>
 
@@ -91,7 +91,7 @@
 <h3 id="specs-heading">仕様・動作環境</h3>
 <dl class="spec-list">
 <dt>対応 OS</dt><dd>Windows 10（バージョン 2004 / ビルド 19041 以降）および Windows 11 · x64 / ARM64</dd>
-<dt>提供形態</dt><dd>Microsoft Store での買い切り（サブスクリプションなし） · 公開準備中</dd>
+<dt>提供形態</dt><dd>Microsoft Store での買い切り（サブスクリプションなし） · 試用版あり（自分で作るリスト 3 件、未完了のタスク 50 件まで）</dd>
 <dt>データ保存</dt><dd>PC 内にローカル保存、オフライン利用、アカウント・テレメトリなし（<a href="privacy.html">プライバシー</a>）</dd>
 <dt>外観テーマ</dt><dd>ライト / ダーク対応（Windows の設定に連動、または手動選択）</dd>
 <dt>表示言語</dt><dd>8 言語に対応：日本語、ドイツ語、英語、フランス語、スペイン語、イタリア語、ポルトガル語（ブラジル）、繁体字中国語</dd>
@@ -105,7 +105,7 @@
 <p>操作手順の詳細は<a href="support.html">使い方ガイド</a>もあわせてご覧ください。</p>
 </div>
 <div class="faq-list">
-<details><summary>いつ Microsoft Store で公開されますか？</summary><p>現在 Microsoft Store での公開に向けて準備を進めており、まだダウンロードはできません。サブスクリプションや広告のない買い切りアプリとして提供する予定です。</p></details>
+<details><summary>試用版はありますか？</summary><p>はい。試用版では、自分で作るリストを 3 件、未完了のタスクを 50 件まで登録できます。この上限はインポート時にも適用されます。製品版は <a href="https://apps.microsoft.com/detail/9ND7XPC6CC7Q?cid=tasknook-web-ja" target="_blank" rel="noopener">Microsoft Store</a> での買い切りで、サブスクリプションも広告もありません。お住まいの国や地域での価格はストアに表示されます。</p></details>
 <details><summary>Microsoft To Do や Outlook のどのファイルを取り込めますか？</summary><p>Microsoft To Do の Graph JSON ファイル（Microsoft Graph Explorer や互換 JSON エクスポートツールで保存した単体ファイル、フォルダー、.zip）と、Windows 用従来版 Outlook から書き出したタスク CSV に対応しています。保存前には必ずプレビューが表示されます。</p></details>
 <details><summary>Microsoft が予告している To Do 終了時の公式エクスポートには対応しますか？</summary><p>Microsoft は 2027年6月30日の終了前にエクスポート手段を提供するとしていますが、ファイル形式や仕様はまだ公開されていません。仕様が公開され次第検証を行いますが、未公開の形式への対応を事前にお約束することはできません。</p></details>
 <details><summary>すべての項目や添付ファイル、共有リストも引き継がれますか？</summary><p>元のファイルに含まれている情報に依存します。Graph JSON からはリスト、タスク、ステップ、メモ、期限、繰り返し、リマインダー、分類を取り込めます。添付ファイル自体は取り込まれずレポートに記載され、共有リストは同期されないローカルコピーになります。Outlook の CSV にはステップおよび「今日の予定」の情報が含まれません。</p></details>

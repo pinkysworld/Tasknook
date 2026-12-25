@@ -418,7 +418,13 @@ nav.wrap {
   color: var(--ink);
 }
 
+.store-badge {
+  display: inline-flex;
+  border-radius: 6px;
+}
+
 .status-note {
+  max-width: 62ch;
   margin-top: 16px;
   font-size: 0.84375rem;
   line-height: 1.55;

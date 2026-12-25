@@ -21,7 +21,7 @@
 <meta property="og:description" content="Local task manager for Windows 10 and 11 with lists, My Day, steps, recurring tasks, and file import from Microsoft To Do and classic Outlook. Offline, no account, one-time purchase.">
 <meta property="og:url" content="https://minh.systems/Tasknook/en/index.html">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../style.css?v=4">
+<link rel="stylesheet" href="../style.css?v=5">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -34,15 +34,15 @@
 <p class="hero-meta">For Windows 10 and 11 · Offline · One-time purchase</p>
 <h1>Your tasks, stored locally on your Windows PC.</h1>
 <p class="lead">Tasknook keeps your lists, daily plans, steps, and recurring due dates on your own machine. No Tasknook account, no cloud sync, and no subscription, with a guided file import for existing lists from Microsoft To Do and classic Outlook. If you prefer, Tasknook can also read your To Do lists directly from your Microsoft account, read-only and only when you start the import.</p>
-<div class="actions"><a class="btn" href="#move">Moving from Microsoft To Do</a><a class="btn-quiet" href="support.html">Read the app guide</a></div>
-<p class="status-note">Coming soon to the Microsoft Store · Release in preparation, no download yet.</p>
+<div class="actions"><a class="store-badge" href="https://apps.microsoft.com/detail/9ND7XPC6CC7Q?cid=tasknook-web-en" target="_blank" rel="noopener"><img src="../img/microsoft-store-en.svg" alt="Get it from Microsoft" width="161" height="44"></a><a class="btn" href="#move">Moving from Microsoft To Do</a><a class="btn-quiet" href="support.html">Read the app guide</a></div>
+<p class="status-note">Available on the Microsoft Store as a one-time purchase; the Store shows the price for your country. The trial covers up to 3 lists of your own and 50 open tasks.</p>
 </div>
 <figure class="app-stage">
 <a class="app-frame" href="../img/tasknook-en-light.png" aria-label="Open full-size app screenshot"><picture>
 <source media="(prefers-color-scheme: dark)" srcset="../img/tasknook-en-dark.png">
 <img src="../img/tasknook-en-light.png" width="1600" height="900" alt="Tasknook on Windows showing list navigation, quick task entry, and the task details pane" fetchpriority="high">
 </picture></a>
-<figcaption><span>Tasknook on Windows: list sidebar, quick entry, and task details pane</span><span>Preview · English interface</span></figcaption>
+<figcaption><span>Tasknook on Windows: list sidebar, quick entry, and task details pane</span><span>English interface</span></figcaption>
 </figure>
 </div></section>
 
@@ -91,7 +91,7 @@
 <h3 id="specs-heading">Specifications</h3>
 <dl class="spec-list">
 <dt>Platform</dt><dd>Windows 10 (version 2004, build 19041 or later) and Windows 11 · x64 and ARM64</dd>
-<dt>License</dt><dd>One-time purchase on the Microsoft Store, no subscription · Release in preparation</dd>
+<dt>License</dt><dd>One-time purchase on the Microsoft Store, no subscription · Trial with up to 3 lists of your own and 50 open tasks</dd>
 <dt>Data storage</dt><dd>Stored locally on your PC, works offline, no account or telemetry (<a href="privacy.html">Privacy</a>)</dd>
 <dt>Appearance</dt><dd>Light and dark themes (follows Windows or set manually)</dd>
 <dt>Languages</dt><dd>8 interface languages: English, German, French, Spanish, Italian, Japanese, Portuguese (Brazil), Traditional Chinese</dd>
@@ -105,7 +105,7 @@
 <p>For step-by-step usage details, see the <a href="support.html">app guide</a>.</p>
 </div>
 <div class="faq-list">
-<details><summary>When will Tasknook be available on the Microsoft Store?</summary><p>The Microsoft Store release is currently in preparation and there is no public download yet. Tasknook will be offered as a one-time purchase with no subscription and no ads.</p></details>
+<details><summary>Is there a trial?</summary><p>Yes. In the trial you can create up to 3 lists of your own and 50 open tasks; the same limits apply to imports. The full version is a one-time purchase on the <a href="https://apps.microsoft.com/detail/9ND7XPC6CC7Q?cid=tasknook-web-en" target="_blank" rel="noopener">Microsoft Store</a> with no subscription and no ads. The Store shows the price for your country.</p></details>
 <details><summary>Which exports from Microsoft To Do and Outlook are supported?</summary><p>Tasknook reads Microsoft To Do Graph JSON files (single files, folders, or .zip archives, such as responses saved from Microsoft Graph Explorer or compatible JSON export tools) as well as task CSV files exported from classic Outlook for Windows. Every import starts with a read-only preview.</p></details>
 <details><summary>Will Tasknook support Microsoft’s announced To Do retirement export?</summary><p>Microsoft has stated that it will provide an export option before retiring To Do on June 30, 2027, but has not published the file format or schema yet. Once a specification is available, we will evaluate it; we do not promise support for unpublished formats.</p></details>
 <details><summary>Are all fields, attachments, and shared lists preserved?</summary><p>That depends on the export source. From Graph JSON, Tasknook imports lists, tasks, steps, notes, due dates, recurrence schedules, reminders, and categories. File attachments are not imported but are listed in the report, and shared lists become standalone local copies without sync. Classic Outlook CSV files do not contain steps or My Day assignments.</p></details>
